@@ -30,8 +30,8 @@
 
 ### 部署
 
-- 部署配置不绑定具体平台：移除 `wrangler.jsonc`、`public/_headers` 与 `wrangler` 依赖，Cloudflare 记录仅在本地保留。
-- 静态资源由托管平台直接响应，`404.html` 作为未命中回退，PWA 的 `sw.js` 保持 no-cache。
+- 部署改为 Cloudflare Workers 静态资源：`wrangler.jsonc` 指定 `dist`，`404.html` 作为未命中回退，`wrangler` 作为开发依赖固定版本。
+- 静态资源由 Worker 直接响应，PWA 的 `sw.js` 保持 no-cache。
 
 ### 工程
 

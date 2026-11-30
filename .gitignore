@@ -14,9 +14,9 @@ public/images/code-featured
 docs/visual
 docs/*.json
 docs/*.psd
+docs/Cloudflare部署.md
 
-# Cloudflare 部署记录与本地配置仅保留本地，不随开源仓库发布
-wrangler.jsonc
+# Cloudflare 本地记录不随开源仓库发布
 public/_headers
 docs/Cloudflare部署.md
 

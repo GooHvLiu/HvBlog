@@ -121,16 +121,24 @@ PREVIEW_URL=http://localhost:4173 CHROME_PATH=/path/to/chrome-or-edge npm run vi
 
 ## 项目部署
 
-`npm run build` 产出 `dist/`，是纯静态文件，放到支持自定义 `404` 的静态托管即可。上线前把 `VITE_SITE_URL` 设为正式域名并重新构建，`canonical`、`OG` 与 `sitemap` 都依赖它；部署在子路径时同时设置 `VITE_BASE_PATH`。其余环境变量见 `.env.example`。
+`npm run build` 产出 `dist/`。本项目按 Cloudflare Workers 的静态资源方式部署：根目录 `wrangler.jsonc` 指定 `dist` 为资源目录，未命中地址回退到 `404.html`。
 
-`dist/404.html` 作为未命中地址的回退页，托管平台需要支持自定义 `404`。缓存与安全响应头由托管平台配置，仓库不附带平台相关的响应头文件。
+Cloudflare Workers Builds 设置：
 
-本地确认构建产物：
+- 构建命令：`npm run build`
+- 部署命令：`npx wrangler deploy`
+- 构建变量：`VITE_SITE_URL` 设为正式域名；`VITE_CONTACT_EMAIL` 填联系邮箱；部署在子路径时同时设置 `VITE_BASE_PATH`。
+
+`canonical`、`OG` 与 `sitemap` 都依赖 `VITE_SITE_URL`，上线前必须配置。其余环境变量见 `.env.example`。
+
+本地确认构建与部署配置：
 
 ```bash
 npm run build
-npm run preview
+npx wrangler deploy --dry-run
 ```
+
+缓存与安全响应头由 Worker 或 Cloudflare 面板配置，仓库不附带平台相关的响应头文件。
 
 ## 项目字体
 
