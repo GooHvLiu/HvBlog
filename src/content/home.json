@@ -1,0 +1,878 @@
+{
+  "jobs": [
+    {
+      "title": "General Manager",
+      "company": "IME",
+      "range": "March 2022 - 至今",
+      "url": "#",
+      "html": "<ul>\n<li>团队组建与运营，包括业务、研发、项目、人事行政、生产售后等</li>\n<li>卡式瓶/预充针/西林瓶的不同阶段型灌装加塞标准机研发与销售</li>\n<li>笔式注射器的不同阶段型组装类设备</li>\n<li>各类笔式螺杆的激光刻印</li>\n<li>胰岛素笔的零部件组件与检测</li>\n<li>医疗管式耗材的注塑下料、包装、喷码一体机</li>\n<li>基于视觉引导与 AI 算法的下料组装智能装备</li>\n<li>标准机设备以美国、欧洲、南非等国外市场为主</li>\n<li>非标类设备以国内市场，医疗耗材/笔式注射器/管式产品的生产智能装备为主</li>\n</ul>\n"
+    },
+    {
+      "title": "R&D Director",
+      "company": "LONGi",
+      "range": "March 2021 - March 2022",
+      "url": "https://www.LONGi.com/cn/",
+      "html": "<ul>\n<li>新型高效电池/组件装备及材料新研发设备的开发与升级</li>\n<li>开发管理制度的编制和受控，设备开发团队的建设、人员培训</li>\n<li>激光实验室规划、建设及新型激光设备研发与试制</li>\n<li>设备安全审核、制造安全控制、安装调试安全管理、人员安全培训等</li>\n<li>重点孵化线亲自主导、参与主方案设计、各类协议拟定、审核详细设计</li>\n<li>2022 年初，全国各地研究院陆续迁回西安</li>\n</ul>\n"
+    },
+    {
+      "title": "R&D Director",
+      "company": "CYG",
+      "range": "August 2016 - March 2021",
+      "url": "https://www.cyg.com/",
+      "html": "<ul>\n<li>高级工程师，Apple Watch 机械负责人，年产8500万，0投诉，表扬信3封</li>\n<li>高级工程师，FaceID 机械总负责人，国内首台测试标准仪器执行人</li>\n<li>2018 年，集团晋升，任总工程师一职，全面负责研发管理工作</li>\n<li>产品功能升级/标准化，降本10%，作为主讲人召开新品发布会</li>\n<li>晋升为研发总监，向总经理汇报</li>\n<li>2019年 - 2020年，发布3款新品并赴日本优化子品牌产品线的升级开发工作</li>\n<li>2021年在集团大制造北迁政策下，协助集团将整体研发/技术/运营迁至河南</li>\n</ul>\n"
+    },
+    {
+      "title": "Mechanical Engineer",
+      "company": "SIFO",
+      "range": "Nov. 2010 - July 2016",
+      "url": "https://www.sifo-ltd.com/",
+      "html": "<ul>\n<li>负责 Apple 手机/手表/RF射频测试设备与仪器的开发</li>\n<li>方案、报价、设计、打样、验证、量产全流程执行、管理及反馈优化</li>\n<li>3项实用新型专利申请通过</li>\n<li>日常带2-3人、高峰10人团队，初步接触并尝试管理</li>\n</ul>\n"
+    },
+    {
+      "title": "Equipment Engineer",
+      "company": "AUO",
+      "range": "March 2010 - Nov. 2010",
+      "url": "https://www.auo.com/zh-CN",
+      "html": "<ul>\n<li>BEOL设备的日常维护、保养和管理</li>\n<li>所需零部件绘制、采购并跟踪测试进度</li>\n<li>对所管辖设备的稳定性、稼动率、良品率、生产指标负责</li>\n<li>DownRatio 统计及季度级改善项执行与跟踪，降低宕机率，提高产能</li>\n</ul>\n"
+    }
+  ],
+  "worksFeatured": [
+    {
+      "title": "桌面式灌装加塞机",
+      "cover": "/images/featured/TabletopFS/cover.png",
+      "coverAvif": "/images/featured/TabletopFS/cover.avif",
+      "coverWebp": "/images/featured/TabletopFS/cover.webp",
+      "coverSmallAvif": "/images/featured/TabletopFS/cover-700.avif",
+      "coverSmallWebp": "/images/featured/TabletopFS/cover-700.webp",
+      "coverWidth": 1280,
+      "coverHeight": 800,
+      "coverSmallWidth": 700,
+      "external": "",
+      "cta": "",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/content/works/featured/TabletopFS/desc.png",
+      "tech": [
+        "灌装系统",
+        "加塞系统",
+        "真空系统",
+        "多配方切换"
+      ],
+      "html": "<p>兼容全球不同电压，插电即用；自生成负压系统；可独立实现药液灌装与加塞功能；灌装精度2%；适用于 <a href=\"/files/FS/cartridge.jpeg\">卡式瓶</a> , <a href=\"/files/FS/prefilled-s.jpeg\">预充针</a> , <a href=\"/files/FS/vial.jpeg\">西林瓶</a> , 并且多配方切换即可</p>\n"
+    },
+    {
+      "title": "移动式灌装加塞机",
+      "cover": "/images/featured/MovableFS/cover.png",
+      "coverAvif": "/images/featured/MovableFS/cover.avif",
+      "coverWebp": "/images/featured/MovableFS/cover.webp",
+      "coverSmallAvif": "/images/featured/MovableFS/cover-700.avif",
+      "coverSmallWebp": "/images/featured/MovableFS/cover-700.webp",
+      "coverWidth": 1280,
+      "coverHeight": 800,
+      "coverSmallWidth": 700,
+      "external": "",
+      "cta": "",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/content/works/featured/MovableFS/desc.png",
+      "tech": [
+        "预约灭菌系统",
+        "灌装加塞系统",
+        "多配方切换",
+        "审计追踪"
+      ],
+      "html": "<p>设备尺寸0.85米 × 1.5米，可便捷移动；具备预约过氧化氢 + 紫外灭菌；整盘（100支）灌装加塞，自动上下料；配有层流罩，符合GMP标准；全系西门子伺服控制；灌装精度2%；适用于 <a href=\"/files/FS/cartridge.jpeg\">卡式瓶</a> , <a href=\"/files/FS/prefilled-s.jpeg\">预充针</a> , <a href=\"/files/FS/vial.jpeg\">西林瓶</a> , 并且多配方切换即可</p>\n"
+    },
+    {
+      "title": "全自动螺旋套筒镭雕机",
+      "cover": "/images/featured/LaserMachine/cover.png",
+      "coverAvif": "/images/featured/LaserMachine/cover.avif",
+      "coverWebp": "/images/featured/LaserMachine/cover.webp",
+      "coverSmallAvif": "/images/featured/LaserMachine/cover-700.avif",
+      "coverSmallWebp": "/images/featured/LaserMachine/cover-700.webp",
+      "coverWidth": 1280,
+      "coverHeight": 800,
+      "coverSmallWidth": 700,
+      "external": "",
+      "cta": "",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/content/works/featured/LaserMachine/desc.png",
+      "tech": [
+        "供料系统",
+        "磁悬浮移栽",
+        "基恩士镭雕器",
+        "多产品兼容"
+      ],
+      "html": "<p>磁悬浮搬运模组，一机可定制搭配多款（1-3款）免换型螺杆；全自动振动盘上料；四轴机械手下料；速度可达80支/分钟；对比印刷效果更细腻，更美观；适用于不同刻度的 <a href=\"/files/pen/e-r-pen.jpeg\">外旋式</a> , <a href=\"/files/pen/i-r-pen.jpeg\">内旋式</a>笔式注射器螺旋套筒, 并且多配方切换即可</p>\n"
+    },
+    {
+      "title": "笔式注射器组装监测设备",
+      "cover": "/images/featured/PenSyringe/cover.png",
+      "coverAvif": "/images/featured/PenSyringe/cover.avif",
+      "coverWebp": "/images/featured/PenSyringe/cover.webp",
+      "coverSmallAvif": "/images/featured/PenSyringe/cover-700.avif",
+      "coverSmallWebp": "/images/featured/PenSyringe/cover-700.webp",
+      "coverWidth": 1280,
+      "coverHeight": 800,
+      "coverSmallWidth": 700,
+      "external": "",
+      "cta": "",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/content/works/featured/PenSyringe/desc.png",
+      "tech": [
+        "回转平台",
+        "压力监测",
+        "位移监测",
+        "审计追踪"
+      ],
+      "html": "<p>人工上下料；自动检测胶塞位移并同步计算旋转角度；组装压合可设定压力范围并实时监测；速度可达600-750支/小时；定制后，适用于 <a href=\"/files/pen/e-r-pen.jpeg\">外旋式</a> , <a href=\"/files/pen/i-r-pen.jpeg\">内旋式</a>, <a href=\"/files/pen/ai-pen.jpeg\">二步法笔</a></p>\n"
+    }
+  ],
+  "worksProjects": [
+    {
+      "date": "2025-9-25",
+      "title": "卡式瓶视检下料装盒机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/Cartridge/bottle.jpeg",
+      "external": "",
+      "tech": [
+        "视觉追踪",
+        "四轴机器人",
+        "步进送料"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>1.5 / 3.0ml卡式瓶追踪步进分料；整盒下料，多盒上下料；0.5秒/支</p>\n"
+    },
+    {
+      "date": "2025-8-5",
+      "title": "细胞工厂超声波焊接设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
+      "external": "",
+      "tech": [
+        "手动上料",
+        "超声波焊接"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>细胞工厂多层焊接，最大支持40层焊接；人工上料、超声波焊接</p>\n"
+    },
+    {
+      "date": "2025-8-5",
+      "title": "细胞工厂点胶固化设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
+      "external": "",
+      "tech": [
+        "手动上料",
+        "多层扶正",
+        "自动点胶机构",
+        "紫外固化"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>细胞工厂多层点胶、固化，最大支持40层焊接；人工上料、转盘搬运；自动点胶、清胶机构；单层紫外固化机构</p>\n"
+    },
+    {
+      "date": "2025-7-30",
+      "title": "内旋式笔式注射器蓄力簧组件蓄力组装机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
+      "external": "",
+      "tech": [
+        "便捷搬运",
+        "手动上料",
+        "蓄力模组",
+        "自动压合"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>内旋式笔式注射器内部通过扭簧蓄力实现动能；该设备通过上料、扭簧蓄力、卡扣定位与组装实现产品蓄力一致性</p>\n"
+    },
+    {
+      "date": "2025-7-25",
+      "title": "内旋式笔式注射器组装压合一体机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
+      "external": "",
+      "tech": [
+        "便捷搬运",
+        "手动上料",
+        "电磁驱动定位",
+        "自动压合"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n针对内旋式笔式注射器中的笔身、药仓与卡式瓶进行组合；单机支持1-6UP定制；手动上料、根据产品进行电磁驱动定位</p>\n"
+    },
+    {
+      "date": "2025-7-25",
+      "title": "二步法式笔式注射器组装压合一体机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/ai-pen.jpeg",
+      "external": "",
+      "tech": [
+        "便捷搬运",
+        "手动上料",
+        "PFS导向",
+        "多重压合",
+        "自动压合"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n针对二步法式笔式注射器中的上笔身、下笔身与PFS进行组合；单机支持1-6UP定制；手动上料、PFS导向压合机构</p>\n"
+    },
+    {
+      "date": "2025-7-11",
+      "title": "滴盖超声波熔模焊接组装设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pipe/drip-cap.jpeg",
+      "external": "",
+      "tech": [
+        "振动盘上料",
+        "冷切技术",
+        "超声波焊接",
+        "静电消除",
+        "AI神经网络算法",
+        "自动下料"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n滴管滴盖自动上料；薄膜通过自研冷切 /除静电 模组+PPU机构上料；焊接采用超声波焊接；通过视觉AI算法检测，剔废后下料</p>\n"
+    },
+    {
+      "date": "2025-10-12",
+      "title": "细菌培养皿全自动包装机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/culture/bacterial-dish.jpeg",
+      "external": "",
+      "tech": [
+        "模具下料机械手",
+        "合模机构",
+        "打包模块",
+        "喷墨模块",
+        "真空热封"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>模具出料 6+6 ，机械手搬运；通过合模机构将出料产品进行合模输送；打包模块单包打包数量24pcs；抽真空热封后喷码</p>\n"
+    },
+    {
+      "date": "2024-5-8",
+      "title": "培养瓶四通道气密测试",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/culture/flask-products.jpeg",
+      "external": "",
+      "tech": [
+        "气密检测",
+        "多产品换型兼容"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n兼容多款培养皿尺寸，四通道气密检测仪器</p>\n"
+    },
+    {
+      "date": "2024-3-12",
+      "title": "普通冻存管组装设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/cryovial/ie-rotation-cryovial-assem.jpeg",
+      "external": "",
+      "tech": [
+        "振动盘上料",
+        "视觉检测",
+        "兼容多款产品",
+        "内外旋自动组装",
+        "兼容装袋 / 装盒"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n兼容最多8款产品，管帽振动盘上料；前端可对接定制丝印机，产能80支/分钟；具备视觉检测旋拧高度并剔废；兼容装袋 / 装盒</p>\n"
+    },
+    {
+      "date": "2024-10-16",
+      "title": "一次性注射笔零部件组装线",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/disposablePen-parts.jpeg",
+      "external": "",
+      "tech": [
+        "凸轮驱动",
+        "振动盘上料",
+        "视觉检测",
+        "压位监测",
+        "AI神经网络算法",
+        "治具检测清洁"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n13款零件振动盘上料；标准机台采用凸轮驱动、治具移栽；组装效果经视觉检测判定；兼容多款颜色；自监控压力与位移；治具清洁与检测模块</p>\n"
+    },
+    {
+      "date": "2023-12-20",
+      "title": "重复性注射笔零部件组装线",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/RepetitivePen-parts.jpeg",
+      "external": "",
+      "tech": [
+        "振动盘上料",
+        "视觉检测",
+        "压位监测",
+        "弹簧上料"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n8款零件组装，弹簧振动盘上料；组装效果经视觉检测判定；自监控压力与位移</p>\n"
+    },
+    {
+      "date": "2023-10-7",
+      "title": "冻存管三码合一镭雕组装机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/cryovial/three-RQCode-laser.jpeg",
+      "external": "",
+      "tech": [
+        "柔性振动盘",
+        "激光刻印",
+        "视觉检测",
+        "四轴机械手"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n兼容多款规格产品；柔性振动盘上料；激光镭雕刻印；多治具回流周转；下料自动检三码合一并自动装盒与剔废</p>\n"
+    },
+    {
+      "date": "2022-3-8",
+      "title": "光伏组件新技术路线孵化线设备",
+      "github": "",
+      "external": "",
+      "tech": [
+        "激光开槽",
+        "丝网印刷",
+        "电镀铜",
+        "喷涂技术",
+        "沉积钝化"
+      ],
+      "company": "CYG",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n金额大、交期紧、任务重；全新的电池、组件技术路线；组件材料生产孵化线和排版生产孵化线；作为设备项目总负责人，整条材料生产、材料检验、半成品装配、成品排版生产线，通过自主开发、定制/联合开发完成</p>\n"
+    },
+    {
+      "date": "2018-3-5",
+      "title": "Apple Watch 项目组装、测试线",
+      "github": "",
+      "external": "",
+      "tech": [
+        "微针测试",
+        "浮动自导向",
+        "航空材料应用",
+        "静电消除",
+        "四轴机械手",
+        "测试平台"
+      ],
+      "company": "CYG",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目特性：\n协调资源将输入转换成设计资料；与客户检讨方案及当前问题点；项目检讨、设计审核；追踪交期,协调职能组执行；协同PM/EE/SW，客户端的技术沟通</p>\n"
+    },
+    {
+      "date": "2016-12-15",
+      "title": "Apple Watch 多类型 11 头连接器测试设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/3C/connects.jpeg",
+      "external": "",
+      "tech": [
+        "微针测试",
+        "浮动自导向",
+        "航空材料应用"
+      ],
+      "company": "CYG",
+      "ios": "",
+      "android": "",
+      "html": "<p>11款B2B连接器同步测试技术攻关；多种旋转垂直压技术攻关；ORB测试技术的阻抗分析及技术攻关；ZIF连接器的半自动&amp;全自动测试技术首次验证成功并导入量产</p>\n"
+    },
+    {
+      "date": "2014-5-15",
+      "title": "Iphone 射频线测试设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/3C/RF-Cable.jpeg",
+      "external": "",
+      "tech": [
+        "微针测试",
+        "射频技术",
+        "非金属材料应用"
+      ],
+      "company": "SIFO",
+      "ios": "",
+      "android": "",
+      "html": "<p>负责 Iphone RF-Cable及装配测试平台开发、FPC 软排功能测试</p>\n"
+    },
+    {
+      "date": "2012-7-10",
+      "title": "Iphone 组装/测试设备",
+      "github": "",
+      "external": "",
+      "tech": [
+        "微针测试",
+        "阻抗测试",
+        "多轴联动",
+        "视觉检测",
+        "锁螺丝机",
+        "点胶机"
+      ],
+      "company": "SIFO",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目特性：\n项目交期紧；品质要求高；前期的资料不完整或者完全保密；产品精度要求高，测试环境高要求；对售后人员的专业度和技术人员解决问题的能力要求高</p>\n"
+    }
+  ],
+  "worksArchiveProjects": [
+    {
+      "date": "2025-9-25",
+      "title": "卡式瓶视检下料装盒机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/Cartridge/bottle.jpeg",
+      "external": "",
+      "tech": [
+        "视觉追踪",
+        "四轴机器人",
+        "步进送料"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>1.5 / 3.0ml卡式瓶追踪步进分料；整盒下料，多盒上下料；0.5秒/支</p>\n"
+    },
+    {
+      "date": "2025-8-5",
+      "title": "细胞工厂超声波焊接设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
+      "external": "",
+      "tech": [
+        "手动上料",
+        "超声波焊接"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>细胞工厂多层焊接，最大支持40层焊接；人工上料、超声波焊接</p>\n"
+    },
+    {
+      "date": "2025-8-5",
+      "title": "细胞工厂点胶固化设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
+      "external": "",
+      "tech": [
+        "手动上料",
+        "多层扶正",
+        "自动点胶机构",
+        "紫外固化"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>细胞工厂多层点胶、固化，最大支持40层焊接；人工上料、转盘搬运；自动点胶、清胶机构；单层紫外固化机构</p>\n"
+    },
+    {
+      "date": "2025-7-30",
+      "title": "内旋式笔式注射器蓄力簧组件蓄力组装机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
+      "external": "",
+      "tech": [
+        "便捷搬运",
+        "手动上料",
+        "蓄力模组",
+        "自动压合"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>内旋式笔式注射器内部通过扭簧蓄力实现动能；该设备通过上料、扭簧蓄力、卡扣定位与组装实现产品蓄力一致性</p>\n"
+    },
+    {
+      "date": "2025-7-25",
+      "title": "内旋式笔式注射器组装压合一体机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
+      "external": "",
+      "tech": [
+        "便捷搬运",
+        "手动上料",
+        "电磁驱动定位",
+        "自动压合"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n针对内旋式笔式注射器中的笔身、药仓与卡式瓶进行组合；单机支持1-6UP定制；手动上料、根据产品进行电磁驱动定位</p>\n"
+    },
+    {
+      "date": "2025-7-25",
+      "title": "二步法式笔式注射器组装压合一体机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/ai-pen.jpeg",
+      "external": "",
+      "tech": [
+        "便捷搬运",
+        "手动上料",
+        "PFS导向",
+        "多重压合",
+        "自动压合"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n针对二步法式笔式注射器中的上笔身、下笔身与PFS进行组合；单机支持1-6UP定制；手动上料、PFS导向压合机构</p>\n"
+    },
+    {
+      "date": "2025-7-11",
+      "title": "滴盖超声波熔模焊接组装设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pipe/drip-cap.jpeg",
+      "external": "",
+      "tech": [
+        "振动盘上料",
+        "冷切技术",
+        "超声波焊接",
+        "静电消除",
+        "AI神经网络算法",
+        "自动下料"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n滴管滴盖自动上料；薄膜通过自研冷切 /除静电 模组+PPU机构上料；焊接采用超声波焊接；通过视觉AI算法检测，剔废后下料</p>\n"
+    },
+    {
+      "date": "2025-10-12",
+      "title": "细菌培养皿全自动包装机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/culture/bacterial-dish.jpeg",
+      "external": "",
+      "tech": [
+        "模具下料机械手",
+        "合模机构",
+        "打包模块",
+        "喷墨模块",
+        "真空热封"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>模具出料 6+6 ，机械手搬运；通过合模机构将出料产品进行合模输送；打包模块单包打包数量24pcs；抽真空热封后喷码</p>\n"
+    },
+    {
+      "date": "2024-5-8",
+      "title": "培养瓶四通道气密测试",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/culture/flask-products.jpeg",
+      "external": "",
+      "tech": [
+        "气密检测",
+        "多产品换型兼容"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n兼容多款培养皿尺寸，四通道气密检测仪器</p>\n"
+    },
+    {
+      "date": "2024-3-12",
+      "title": "普通冻存管组装设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/cryovial/ie-rotation-cryovial-assem.jpeg",
+      "external": "",
+      "tech": [
+        "振动盘上料",
+        "视觉检测",
+        "兼容多款产品",
+        "内外旋自动组装",
+        "兼容装袋 / 装盒"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n兼容最多8款产品，管帽振动盘上料；前端可对接定制丝印机，产能80支/分钟；具备视觉检测旋拧高度并剔废；兼容装袋 / 装盒</p>\n"
+    },
+    {
+      "date": "2024-10-16",
+      "title": "一次性注射笔零部件组装线",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/disposablePen-parts.jpeg",
+      "external": "",
+      "tech": [
+        "凸轮驱动",
+        "振动盘上料",
+        "视觉检测",
+        "压位监测",
+        "AI神经网络算法",
+        "治具检测清洁"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n13款零件振动盘上料；标准机台采用凸轮驱动、治具移栽；组装效果经视觉检测判定；兼容多款颜色；自监控压力与位移；治具清洁与检测模块</p>\n"
+    },
+    {
+      "date": "2023-12-20",
+      "title": "重复性注射笔零部件组装线",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/RepetitivePen-parts.jpeg",
+      "external": "",
+      "tech": [
+        "振动盘上料",
+        "视觉检测",
+        "压位监测",
+        "弹簧上料"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n8款零件组装，弹簧振动盘上料；组装效果经视觉检测判定；自监控压力与位移</p>\n"
+    },
+    {
+      "date": "2023-10-7",
+      "title": "冻存管三码合一镭雕组装机",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/cryovial/three-RQCode-laser.jpeg",
+      "external": "",
+      "tech": [
+        "柔性振动盘",
+        "激光刻印",
+        "视觉检测",
+        "四轴机械手"
+      ],
+      "company": "IME",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n兼容多款规格产品；柔性振动盘上料；激光镭雕刻印；多治具回流周转；下料自动检三码合一并自动装盒与剔废</p>\n"
+    },
+    {
+      "date": "2022-3-8",
+      "title": "光伏组件新技术路线孵化线设备",
+      "github": "",
+      "external": "",
+      "tech": [
+        "激光开槽",
+        "丝网印刷",
+        "电镀铜",
+        "喷涂技术",
+        "沉积钝化"
+      ],
+      "company": "CYG",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目描述：\n金额大、交期紧、任务重；全新的电池、组件技术路线；组件材料生产孵化线和排版生产孵化线；作为设备项目总负责人，整条材料生产、材料检验、半成品装配、成品排版生产线，通过自主开发、定制/联合开发完成</p>\n"
+    },
+    {
+      "date": "2018-3-5",
+      "title": "Apple Watch 项目组装、测试线",
+      "github": "",
+      "external": "",
+      "tech": [
+        "微针测试",
+        "浮动自导向",
+        "航空材料应用",
+        "静电消除",
+        "四轴机械手",
+        "测试平台"
+      ],
+      "company": "CYG",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目特性：\n协调资源将输入转换成设计资料；与客户检讨方案及当前问题点；项目检讨、设计审核；追踪交期,协调职能组执行；协同PM/EE/SW，客户端的技术沟通</p>\n"
+    },
+    {
+      "date": "2016-12-15",
+      "title": "Apple Watch 多类型 11 头连接器测试设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/3C/connects.jpeg",
+      "external": "",
+      "tech": [
+        "微针测试",
+        "浮动自导向",
+        "航空材料应用"
+      ],
+      "company": "CYG",
+      "ios": "",
+      "android": "",
+      "html": "<p>11款B2B连接器同步测试技术攻关；多种旋转垂直压技术攻关；ORB测试技术的阻抗分析及技术攻关；ZIF连接器的半自动&amp;全自动测试技术首次验证成功并导入量产</p>\n"
+    },
+    {
+      "date": "2014-5-15",
+      "title": "Iphone 射频线测试设备",
+      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/3C/RF-Cable.jpeg",
+      "external": "",
+      "tech": [
+        "微针测试",
+        "射频技术",
+        "非金属材料应用"
+      ],
+      "company": "SIFO",
+      "ios": "",
+      "android": "",
+      "html": "<p>负责 Iphone RF-Cable及装配测试平台开发、FPC 软排功能测试</p>\n"
+    },
+    {
+      "date": "2012-7-10",
+      "title": "Iphone 组装/测试设备",
+      "github": "",
+      "external": "",
+      "tech": [
+        "微针测试",
+        "阻抗测试",
+        "多轴联动",
+        "视觉检测",
+        "锁螺丝机",
+        "点胶机"
+      ],
+      "company": "SIFO",
+      "ios": "",
+      "android": "",
+      "html": "<p>项目特性：\n项目交期紧；品质要求高；前期的资料不完整或者完全保密；产品精度要求高，测试环境高要求；对售后人员的专业度和技术人员解决问题的能力要求高</p>\n"
+    }
+  ],
+  "codeFeatured": [
+    {
+      "title": "HvBlog 静态博客",
+      "cover": "/images/code-featured/01-HvBlog/cover.png",
+      "coverAvif": "/images/code-featured/01-HvBlog/cover.avif",
+      "coverWebp": "/images/code-featured/01-HvBlog/cover.webp",
+      "coverSmallAvif": "/images/code-featured/01-HvBlog/cover-700.avif",
+      "coverSmallWebp": "/images/code-featured/01-HvBlog/cover-700.webp",
+      "coverWidth": 1280,
+      "coverHeight": 800,
+      "coverSmallWidth": 700,
+      "external": "",
+      "cta": "",
+      "github": "https://github.com/GooHvLiu/HvBlog",
+      "tech": [
+        "Vue 3",
+        "Vite",
+        "TypeScript"
+      ],
+      "html": "<p>用于个人博客；Vue 3 + Vite 构建；内容用 Markdown 管理；在 Brittany 基础上使用Vue重构并修改</p>\n"
+    },
+    {
+      "title": "Setp 后端标准框架",
+      "cover": "/images/code-featured/02-Setp/cover.png",
+      "coverAvif": "/images/code-featured/02-Setp/cover.avif",
+      "coverWebp": "/images/code-featured/02-Setp/cover.webp",
+      "coverSmallAvif": "/images/code-featured/02-Setp/cover-700.avif",
+      "coverSmallWebp": "/images/code-featured/02-Setp/cover-700.webp",
+      "coverWidth": 1280,
+      "coverHeight": 800,
+      "coverSmallWidth": 700,
+      "external": "",
+      "cta": "",
+      "github": "https://github.com/GooHvLiu/Setp",
+      "tech": [
+        "nodejs",
+        "Express",
+        "TypeScript",
+        "Prisma",
+        "Docker"
+      ],
+      "html": "<p>Express + TypeScript + Prisma 的后端标准框架，内置 RBAC、JWT、OpenAPI、SQLite/MySQL、Docker 与 CI，可作为 Node.js 服务端项目骨架，与 V3TM 前端标准框架配套。</p>\n"
+    },
+    {
+      "title": "FVBT 前端极简框架基座",
+      "cover": "/images/code-featured/03-FVBT/cover.png",
+      "coverAvif": "/images/code-featured/03-FVBT/cover.avif",
+      "coverWebp": "/images/code-featured/03-FVBT/cover.webp",
+      "coverSmallAvif": "/images/code-featured/03-FVBT/cover-700.avif",
+      "coverSmallWebp": "/images/code-featured/03-FVBT/cover-700.webp",
+      "coverWidth": 1280,
+      "coverHeight": 800,
+      "coverSmallWidth": 700,
+      "external": "",
+      "cta": "",
+      "github": "https://github.com/GooHvLiu/FVBT",
+      "tech": [
+        "Vue 3",
+        "TypeScript",
+        "Element Plus",
+        "Vite"
+      ],
+      "html": "<p>Vue 3 + TypeScript + Element Plus 的前端极简框架基座，内置中英双语、主题令牌与统一请求层，适合快速搭建内容型站点</p>\n"
+    },
+    {
+      "title": "V3TM 前端标准框架",
+      "cover": "/images/code-featured/04-V3TM/cover.png",
+      "coverAvif": "/images/code-featured/04-V3TM/cover.avif",
+      "coverWebp": "/images/code-featured/04-V3TM/cover.webp",
+      "coverSmallAvif": "/images/code-featured/04-V3TM/cover-700.avif",
+      "coverSmallWebp": "/images/code-featured/04-V3TM/cover-700.webp",
+      "coverWidth": 1280,
+      "coverHeight": 800,
+      "coverSmallWidth": 700,
+      "external": "",
+      "cta": "",
+      "github": "https://github.com/GooHvLiu/V3TM",
+      "tech": [
+        "Vue 3",
+        "TypeScript",
+        "Element Plus",
+        "Pinia",
+        "i18n"
+      ],
+      "html": "<p>Vue 3 + Element Plus 的前端标准框架，包含动态菜单、RBAC、i18n、Pinia 与 VitePress 文档站</p>\n"
+    }
+  ],
+  "codeProjects": [
+    {
+      "date": "2026-11-29",
+      "title": "Beagle 自动化测试平台",
+      "github": "https://github.com/GooHvLiu/Beagle",
+      "external": "",
+      "tech": [
+        "Node.js",
+        "Express",
+        "Vue 3",
+        "Element Plus",
+        "SQLite",
+        "插件化"
+      ],
+      "company": "",
+      "ios": "",
+      "android": "",
+      "html": "<p>测试能力以插件形式接入后端，前端按 configSchema 生成配置页、执行页与报告页</p>\n"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Beehive 软件授权管理",
+      "github": "https://github.com/GooHvLiu/Beehive",
+      "external": "",
+      "tech": [
+        "Node.js",
+        "Express",
+        "Vue 2",
+        "Element UI",
+        "RSA",
+        "AES-256"
+      ],
+      "company": "",
+      "ios": "",
+      "android": "",
+      "html": "<p>软件授权管理方案，提供 RSA 签名、AES-256 加密、机器指纹绑定、防时间回退与功能级授权</p>\n"
+    }
+  ],
+  "codeArchiveProjects": [
+    {
+      "date": "2026-11-29",
+      "title": "Beagle 自动化测试平台",
+      "github": "https://github.com/GooHvLiu/Beagle",
+      "external": "",
+      "tech": [
+        "Node.js",
+        "Express",
+        "Vue 3",
+        "Element Plus",
+        "SQLite",
+        "插件化"
+      ],
+      "company": "",
+      "ios": "",
+      "android": "",
+      "html": "<p>测试能力以插件形式接入后端，前端按 configSchema 生成配置页、执行页与报告页</p>\n"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Beehive 软件授权管理",
+      "github": "https://github.com/GooHvLiu/Beehive",
+      "external": "",
+      "tech": [
+        "Node.js",
+        "Express",
+        "Vue 2",
+        "Element UI",
+        "RSA",
+        "AES-256"
+      ],
+      "company": "",
+      "ios": "",
+      "android": "",
+      "html": "<p>软件授权管理方案，提供 RSA 签名、AES-256 加密、机器指纹绑定、防时间回退与功能级授权</p>\n"
+    }
+  ]
+}

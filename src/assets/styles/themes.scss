@@ -1,0 +1,31 @@
+/**
+ * 主题令牌。两套主题共用同一副深色底，差异只在强调色。
+ * 色值统一收在 --accent-* 上，换主题时只覆盖 --green 与 --green-tint。
+ */
+:root {
+  --accent-turquoise-rgb: 94 234 212;
+  --accent-amber-rgb: 240 180 41;
+  --accent-turquoise: rgb(var(--accent-turquoise-rgb));
+  --accent-amber: rgb(var(--accent-amber-rgb));
+}
+
+:root[data-theme='turquoise'] {
+  --green: var(--accent-turquoise);
+  --green-tint: rgb(var(--accent-turquoise-rgb) / 10%);
+}
+
+:root[data-theme='amber'] {
+  --green: var(--accent-amber);
+  --green-tint: rgb(var(--accent-amber-rgb) / 10%);
+}
+
+/**
+ * 只有换主题的那一瞬间挂上这个类，过渡才生效。
+ * 常驻过渡会让所有强调色元素一直参与动画计算，滚动时掉帧。
+ */
+:root.is-theme-switching,
+:root.is-theme-switching * {
+  transition-property: color, background-color, border-color, box-shadow, fill, stroke !important;
+  transition-duration: 200ms !important;
+  transition-timing-function: ease !important;
+}

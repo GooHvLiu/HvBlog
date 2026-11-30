@@ -1,0 +1,12 @@
+{
+  "defaultLocale": "zh-CN",
+  "locales": [
+    {
+      "id": "zh-CN",
+      "label": "中文",
+      "htmlLang": "zh-CN",
+      "ogLocale": "zh_CN",
+      "prefix": ""
+    }
+  ]
+}

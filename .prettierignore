@@ -1,0 +1,12 @@
+dist
+dist-ssg
+node_modules
+package-lock.json
+
+# 自动生成的类型声明与内容索引
+src/types/components.d.ts
+src/content
+
+# 脚本产物：截图与报告，格式由工具决定
+docs/visual
+docs/*.json
