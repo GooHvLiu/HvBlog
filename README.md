@@ -14,7 +14,7 @@
 - 内容源为 `content/` 下的 Markdown，构建时生成 `src/content/home.json`，页面路径在构建期预渲染。
 - 文案全部走词条，语言与主题都由配置驱动，加语言或加主题不需要改页面。
 - 导航右侧可在松石青与琥珀橙之间切换，选择记在 `localStorage`，刷新后保持。
-- 每页输出 title、description、canonical 与 Open Graph 信息；构建期生成 `sitemap.xml` 与 `robots.txt`。
+- 每页输出 title、description、canonical、Open Graph 图片与 JSON-LD；构建期生成 `sitemap.xml` 与 `robots.txt`。
 - PWA 清单与 Service Worker，访问过的页面断网后仍能打开。
 - 静态资源通过 `public/_headers` 设置长缓存，HTML 保持短缓存；`404.html` 兜底。
 

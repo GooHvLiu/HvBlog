@@ -4,7 +4,7 @@ import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import interRegularUrl from '@/assets/fonts/inter/Inter-Regular.woff2?url'
 import { APP_LOCALES, DEFAULT_LOCALE, localeMeta, type AppLocale } from '@/config/locale'
-import { siteConfig } from '@/config/site'
+import { siteConfig, visibleSocialLinks } from '@/config/site'
 import { THEME_COLOR } from '@/config/theme'
 import { useLocalePath } from '@/composables/useAppLocale'
 import { absoluteUrl, joinPath } from '@/utils/path'
@@ -57,6 +57,26 @@ export function useAppSeo(options: SeoOptions): void {
   const alternateLocales = computed<AppLocale[]>(() =>
     APP_LOCALES.filter((item) => item !== currentLocale.value),
   )
+  const structuredData = computed(() => ({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${siteConfig.url}/#website`,
+        url: siteConfig.url,
+        name: siteConfig.name,
+        description: siteConfig.description,
+        inLanguage: localeMeta[currentLocale.value].htmlLang,
+      },
+      {
+        '@type': 'Person',
+        '@id': `${siteConfig.url}/#person`,
+        name: 'GooHv Liu',
+        url: siteConfig.url,
+        sameAs: visibleSocialLinks.map((link) => link.url),
+      },
+    ],
+  }))
 
   const meta = computed(() => {
     const entries = [
@@ -68,7 +88,16 @@ export function useAppSeo(options: SeoOptions): void {
       { property: 'og:site_name', content: siteConfig.name },
       { property: 'og:url', content: absoluteUrl(siteConfig.url, sitePath(route.path)) },
       { property: 'og:locale', content: localeMeta[currentLocale.value].ogLocale },
-      { name: 'twitter:card', content: 'summary' },
+      { name: 'author', content: 'GooHv Liu' },
+      { property: 'og:image', content: absoluteUrl(siteConfig.url, sitePath('og-image.png')) },
+      { property: 'og:image:width', content: '1200' },
+      { property: 'og:image:height', content: '630' },
+      {
+        property: 'og:image:alt',
+        content: `${siteConfig.name} · ${siteConfig.description}`,
+      },
+      { name: 'twitter:image', content: absoluteUrl(siteConfig.url, sitePath('og-image.png')) },
+      { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'apple-mobile-web-app-capable', content: 'yes' },
       { name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent' },
       {
@@ -93,6 +122,12 @@ export function useAppSeo(options: SeoOptions): void {
       lang: computed(() => localeMeta[locale.value as keyof typeof localeMeta].htmlLang),
     },
     meta,
+    script: computed(() => [
+      {
+        type: 'application/ld+json',
+        textContent: JSON.stringify(structuredData.value),
+      },
+    ]),
     link: computed(() => {
       const canonical = {
         rel: 'canonical',
