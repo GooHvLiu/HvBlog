@@ -47,7 +47,7 @@ export const socialLinks: SocialLink[] = [
 /** 没有地址的入口不渲染，避免出现点不开的图标 */
 export const visibleSocialLinks = socialLinks.filter((link) => link.url !== '')
 
-export const email = import.meta.env.VITE_CONTACT_EMAIL || 'you@example.com'
+export const email = import.meta.env.VITE_CONTACT_EMAIL || 'liu@guohv.com'
 
 /** 简历文件放在 public 下；没有素材时保持为空，导航入口自动隐藏 */
 export const resumeUrl = import.meta.env.VITE_RESUME_URL || ''
