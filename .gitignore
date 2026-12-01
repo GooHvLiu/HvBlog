@@ -16,10 +16,6 @@ docs/*.json
 docs/*.psd
 docs/Cloudflare部署.md
 
-# Cloudflare 本地记录不随开源仓库发布
-public/_headers
-docs/Cloudflare部署.md
-
 # 本地环境变量
 .env
 .env.local
