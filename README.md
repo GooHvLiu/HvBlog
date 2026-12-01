@@ -109,6 +109,7 @@ npm run check          # ESLint、Stylelint、vue-tsc
 npm run build          # 内容生成、预渲染、404、SEO 与 PWA
 npm run visual:check   # 需先启动 preview，输出三档视口截图
 npm run pwa:offline    # 需先启动 preview，断网重载归档页
+npm run smoke:check    # 需先启动 preview，检查关键路由
 ```
 
 `visual:check` 默认读取 `http://localhost:4173` 与本机 Chrome，其他环境可以传入：
