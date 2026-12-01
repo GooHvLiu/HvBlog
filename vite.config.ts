@@ -81,10 +81,16 @@ export default defineConfig(({ mode }) => {
           ],
         },
         injectManifest: {
-          globPatterns: ['**/*.{js,css,html,svg,png,ico,woff,woff2,webp,avif}'],
-          globIgnores: ['**/og-image.png'],
-          maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
+          globPatterns: [
+            '**/*.{js,css,html,ico,woff,woff2}',
+            '*.svg',
+            'assets/**/*.{avif,webp,png}',
+            'images/**/*.{avif,webp}',
+            'icons/**/*.{svg,png}',
+          ],
+          maximumFileSizeToCacheInBytes: 2 * 1024 * 1024,
         },
+
         devOptions: {
           enabled: false,
         },
