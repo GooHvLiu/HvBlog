@@ -14,7 +14,6 @@ export default tseslint.config(
       '.wrangler-dry/**',
       'src/types/components.d.ts',
     ],
-
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,
