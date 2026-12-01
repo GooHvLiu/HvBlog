@@ -6,7 +6,14 @@ import prettier from 'eslint-config-prettier'
 
 export default tseslint.config(
   {
-    ignores: ['dist/**', 'dist-ssg/**', 'node_modules/**', 'src/types/components.d.ts'],
+    ignores: [
+      'dist/**',
+      'dist-ssg/**',
+      'node_modules/**',
+      '.wrangler/**',
+      '.wrangler-dry/**',
+      'src/types/components.d.ts',
+    ],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,

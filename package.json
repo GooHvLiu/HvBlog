@@ -34,6 +34,7 @@
     "seo:build": "node scripts/seo/build.mjs",
     "icons:build": "node scripts/pwa/icons.mjs",
     "pwa:offline": "node scripts/pwa/offline-check.mjs",
+    "smoke:check": "node scripts/smoke/check.mjs",
     "images:build": "node scripts/images/optimize.mjs",
     "visual:check": "node scripts/visual/check.mjs",
     "preview": "vite preview",

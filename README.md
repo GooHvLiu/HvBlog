@@ -14,9 +14,9 @@
 - 内容源为 `content/` 下的 Markdown，构建时生成 `src/content/home.json`，页面路径在构建期预渲染。
 - 文案全部走词条，语言与主题都由配置驱动，加语言或加主题不需要改页面。
 - 导航右侧可在松石青与琥珀橙之间切换，选择记在 `localStorage`，刷新后保持。
-- 每页输出 title、description、canonical 与 Open Graph 信息；构建期生成 `sitemap.xml` 与 `robots.txt`。
+- 每页输出 title、description、canonical、Open Graph 图片与 JSON-LD；构建期生成 `sitemap.xml` 与 `robots.txt`。
 - PWA 清单与 Service Worker，访问过的页面断网后仍能打开。
-- 静态资源长缓存与 `404.html` 兜底，产物为纯静态文件，可放到支持自定义 404 的静态托管。
+- 静态资源通过 `public/_headers` 设置长缓存，HTML 保持短缓存；`404.html` 兜底。
 
 ## 环境要求
 
@@ -109,6 +109,7 @@ npm run check          # ESLint、Stylelint、vue-tsc
 npm run build          # 内容生成、预渲染、404、SEO 与 PWA
 npm run visual:check   # 需先启动 preview，输出三档视口截图
 npm run pwa:offline    # 需先启动 preview，断网重载归档页
+npm run smoke:check    # 需先启动 preview，检查关键路由
 ```
 
 `visual:check` 默认读取 `http://localhost:4173` 与本机 Chrome，其他环境可以传入：
@@ -138,7 +139,7 @@ npm run build
 npx wrangler deploy --dry-run
 ```
 
-缓存与安全响应头由 Worker 或 Cloudflare 面板配置，仓库不附带平台相关的响应头文件。
+缓存与安全响应头以 `public/_headers` 随仓库维护，Cloudflare Workers 会读取该文件；HSTS 在 Cloudflare 面板开启。
 
 ## 项目字体
 

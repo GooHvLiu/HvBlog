@@ -18,8 +18,11 @@ jobs:
           cache: npm
 
       - run: npm ci
-      - run: npm run content:build
       - run: npm run format:check
       - run: npm run check
       - run: npm run build
       - run: npx wrangler deploy --dry-run
+      - run: |
+          npm run preview -- --host 127.0.0.1 &
+          npm run smoke:check
+          npm run pwa:offline
