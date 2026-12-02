@@ -5,14 +5,14 @@
   "type": "module",
   "private": true,
   "license": "MIT",
-  "author": "GooHvLiu",
+  "author": "GuohvLiu",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GooHvLiu/HvBlog.git"
+    "url": "git+https://github.com/GuohvLiu/HvBlog.git"
   },
-  "homepage": "https://github.com/GooHvLiu/HvBlog#readme",
+  "homepage": "https://github.com/GuohvLiu/HvBlog#readme",
   "bugs": {
-    "url": "https://github.com/GooHvLiu/HvBlog/issues"
+    "url": "https://github.com/GuohvLiu/HvBlog/issues"
   },
   "engines": {
     "node": ">=20.19.0",

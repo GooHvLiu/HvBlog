@@ -2,7 +2,7 @@
 title: 'V3TM 前端标准框架'
 order: 4
 cover: './desc.png'
-github: 'https://github.com/GooHvLiu/V3TM'
+github: 'https://github.com/GuohvLiu/V3TM'
 tech:
   - Vue 3
   - TypeScript

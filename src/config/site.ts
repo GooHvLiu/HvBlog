@@ -5,7 +5,7 @@ export const siteConfig = {
   name: import.meta.env.VITE_APP_TITLE || 'HvBlog',
   description: import.meta.env.VITE_APP_DESCRIPTION || 'HvBlog —— 个人简介、技术博客和项目介绍。',
   url: (import.meta.env.VITE_SITE_URL || 'https://example.com').replace(/\/+$/, ''),
-  repository: 'https://github.com/GooHvLiu/HvBlog',
+  repository: 'https://github.com/GuohvLiu/HvBlog',
   defaultLocale: DEFAULT_LOCALE as AppLocale,
   locales: APP_LOCALES,
   baseOn: 'https://github.com/bchiang7/v4',
@@ -38,7 +38,7 @@ export interface SocialLink {
 }
 
 export const socialLinks: SocialLink[] = [
-  { name: 'GitHub', labelKey: 'social.github', url: 'https://github.com/GooHvLiu' },
+  { name: 'GitHub', labelKey: 'social.github', url: 'https://github.com/GuohvLiu' },
   { name: 'Bilibili', labelKey: 'social.bilibili', url: 'https://space.bilibili.com/487345124' },
   // 二维码图片放到 public/images/ 下，这里填 /images/wechat-qr.png
   { name: 'WeChat', labelKey: 'social.wechat', url: '' },

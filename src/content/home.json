@@ -49,7 +49,7 @@
       "coverSmallWidth": 700,
       "external": "",
       "cta": "",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/content/works/featured/TabletopFS/desc.png",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/content/works/featured/TabletopFS/desc.png",
       "tech": [
         "灌装系统",
         "加塞系统",
@@ -70,7 +70,7 @@
       "coverSmallWidth": 700,
       "external": "",
       "cta": "",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/content/works/featured/MovableFS/desc.png",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/content/works/featured/MovableFS/desc.png",
       "tech": [
         "预约灭菌系统",
         "灌装加塞系统",
@@ -91,7 +91,7 @@
       "coverSmallWidth": 700,
       "external": "",
       "cta": "",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/content/works/featured/LaserMachine/desc.png",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/content/works/featured/LaserMachine/desc.png",
       "tech": [
         "供料系统",
         "磁悬浮移栽",
@@ -112,7 +112,7 @@
       "coverSmallWidth": 700,
       "external": "",
       "cta": "",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/content/works/featured/PenSyringe/desc.png",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/content/works/featured/PenSyringe/desc.png",
       "tech": [
         "回转平台",
         "压力监测",
@@ -126,7 +126,7 @@
     {
       "date": "2025-9-25",
       "title": "卡式瓶视检下料装盒机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/Cartridge/bottle.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/Cartridge/bottle.jpeg",
       "external": "",
       "tech": [
         "视觉追踪",
@@ -141,7 +141,7 @@
     {
       "date": "2025-8-5",
       "title": "细胞工厂超声波焊接设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
       "external": "",
       "tech": [
         "手动上料",
@@ -155,7 +155,7 @@
     {
       "date": "2025-8-5",
       "title": "细胞工厂点胶固化设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
       "external": "",
       "tech": [
         "手动上料",
@@ -171,7 +171,7 @@
     {
       "date": "2025-7-30",
       "title": "内旋式笔式注射器蓄力簧组件蓄力组装机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
       "external": "",
       "tech": [
         "便捷搬运",
@@ -187,7 +187,7 @@
     {
       "date": "2025-7-25",
       "title": "内旋式笔式注射器组装压合一体机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
       "external": "",
       "tech": [
         "便捷搬运",
@@ -203,7 +203,7 @@
     {
       "date": "2025-7-25",
       "title": "二步法式笔式注射器组装压合一体机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/ai-pen.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/ai-pen.jpeg",
       "external": "",
       "tech": [
         "便捷搬运",
@@ -220,7 +220,7 @@
     {
       "date": "2025-7-11",
       "title": "滴盖超声波熔模焊接组装设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pipe/drip-cap.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pipe/drip-cap.jpeg",
       "external": "",
       "tech": [
         "振动盘上料",
@@ -238,7 +238,7 @@
     {
       "date": "2025-10-12",
       "title": "细菌培养皿全自动包装机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/culture/bacterial-dish.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/culture/bacterial-dish.jpeg",
       "external": "",
       "tech": [
         "模具下料机械手",
@@ -255,7 +255,7 @@
     {
       "date": "2024-5-8",
       "title": "培养瓶四通道气密测试",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/culture/flask-products.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/culture/flask-products.jpeg",
       "external": "",
       "tech": [
         "气密检测",
@@ -269,7 +269,7 @@
     {
       "date": "2024-3-12",
       "title": "普通冻存管组装设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/cryovial/ie-rotation-cryovial-assem.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/cryovial/ie-rotation-cryovial-assem.jpeg",
       "external": "",
       "tech": [
         "振动盘上料",
@@ -286,7 +286,7 @@
     {
       "date": "2024-10-16",
       "title": "一次性注射笔零部件组装线",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/disposablePen-parts.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/disposablePen-parts.jpeg",
       "external": "",
       "tech": [
         "凸轮驱动",
@@ -304,7 +304,7 @@
     {
       "date": "2023-12-20",
       "title": "重复性注射笔零部件组装线",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/RepetitivePen-parts.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/RepetitivePen-parts.jpeg",
       "external": "",
       "tech": [
         "振动盘上料",
@@ -320,7 +320,7 @@
     {
       "date": "2023-10-7",
       "title": "冻存管三码合一镭雕组装机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/cryovial/three-RQCode-laser.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/cryovial/three-RQCode-laser.jpeg",
       "external": "",
       "tech": [
         "柔性振动盘",
@@ -371,7 +371,7 @@
     {
       "date": "2016-12-15",
       "title": "Apple Watch 多类型 11 头连接器测试设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/3C/connects.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/3C/connects.jpeg",
       "external": "",
       "tech": [
         "微针测试",
@@ -386,7 +386,7 @@
     {
       "date": "2014-5-15",
       "title": "Iphone 射频线测试设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/3C/RF-Cable.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/3C/RF-Cable.jpeg",
       "external": "",
       "tech": [
         "微针测试",
@@ -421,7 +421,7 @@
     {
       "date": "2025-9-25",
       "title": "卡式瓶视检下料装盒机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/Cartridge/bottle.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/Cartridge/bottle.jpeg",
       "external": "",
       "tech": [
         "视觉追踪",
@@ -436,7 +436,7 @@
     {
       "date": "2025-8-5",
       "title": "细胞工厂超声波焊接设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
       "external": "",
       "tech": [
         "手动上料",
@@ -450,7 +450,7 @@
     {
       "date": "2025-8-5",
       "title": "细胞工厂点胶固化设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg",
       "external": "",
       "tech": [
         "手动上料",
@@ -466,7 +466,7 @@
     {
       "date": "2025-7-30",
       "title": "内旋式笔式注射器蓄力簧组件蓄力组装机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
       "external": "",
       "tech": [
         "便捷搬运",
@@ -482,7 +482,7 @@
     {
       "date": "2025-7-25",
       "title": "内旋式笔式注射器组装压合一体机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg",
       "external": "",
       "tech": [
         "便捷搬运",
@@ -498,7 +498,7 @@
     {
       "date": "2025-7-25",
       "title": "二步法式笔式注射器组装压合一体机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/ai-pen.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/ai-pen.jpeg",
       "external": "",
       "tech": [
         "便捷搬运",
@@ -515,7 +515,7 @@
     {
       "date": "2025-7-11",
       "title": "滴盖超声波熔模焊接组装设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pipe/drip-cap.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pipe/drip-cap.jpeg",
       "external": "",
       "tech": [
         "振动盘上料",
@@ -533,7 +533,7 @@
     {
       "date": "2025-10-12",
       "title": "细菌培养皿全自动包装机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/culture/bacterial-dish.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/culture/bacterial-dish.jpeg",
       "external": "",
       "tech": [
         "模具下料机械手",
@@ -550,7 +550,7 @@
     {
       "date": "2024-5-8",
       "title": "培养瓶四通道气密测试",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/culture/flask-products.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/culture/flask-products.jpeg",
       "external": "",
       "tech": [
         "气密检测",
@@ -564,7 +564,7 @@
     {
       "date": "2024-3-12",
       "title": "普通冻存管组装设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/cryovial/ie-rotation-cryovial-assem.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/cryovial/ie-rotation-cryovial-assem.jpeg",
       "external": "",
       "tech": [
         "振动盘上料",
@@ -581,7 +581,7 @@
     {
       "date": "2024-10-16",
       "title": "一次性注射笔零部件组装线",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/disposablePen-parts.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/disposablePen-parts.jpeg",
       "external": "",
       "tech": [
         "凸轮驱动",
@@ -599,7 +599,7 @@
     {
       "date": "2023-12-20",
       "title": "重复性注射笔零部件组装线",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/pen/RepetitivePen-parts.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/RepetitivePen-parts.jpeg",
       "external": "",
       "tech": [
         "振动盘上料",
@@ -615,7 +615,7 @@
     {
       "date": "2023-10-7",
       "title": "冻存管三码合一镭雕组装机",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/cryovial/three-RQCode-laser.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/cryovial/three-RQCode-laser.jpeg",
       "external": "",
       "tech": [
         "柔性振动盘",
@@ -666,7 +666,7 @@
     {
       "date": "2016-12-15",
       "title": "Apple Watch 多类型 11 头连接器测试设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/3C/connects.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/3C/connects.jpeg",
       "external": "",
       "tech": [
         "微针测试",
@@ -681,7 +681,7 @@
     {
       "date": "2014-5-15",
       "title": "Iphone 射频线测试设备",
-      "github": "https://github.com/GooHvLiu/HvBlog/blob/main/public/files/3C/RF-Cable.jpeg",
+      "github": "https://github.com/GuohvLiu/HvBlog/blob/main/public/files/3C/RF-Cable.jpeg",
       "external": "",
       "tech": [
         "微针测试",
@@ -725,7 +725,7 @@
       "coverSmallWidth": 700,
       "external": "",
       "cta": "",
-      "github": "https://github.com/GooHvLiu/HvBlog",
+      "github": "https://github.com/GuohvLiu/HvBlog",
       "tech": [
         "Vue 3",
         "Vite",
@@ -745,7 +745,7 @@
       "coverSmallWidth": 700,
       "external": "",
       "cta": "",
-      "github": "https://github.com/GooHvLiu/Setp",
+      "github": "https://github.com/GuohvLiu/Setp",
       "tech": [
         "nodejs",
         "Express",
@@ -767,7 +767,7 @@
       "coverSmallWidth": 700,
       "external": "",
       "cta": "",
-      "github": "https://github.com/GooHvLiu/FVBT",
+      "github": "https://github.com/GuohvLiu/FVBT",
       "tech": [
         "Vue 3",
         "TypeScript",
@@ -788,7 +788,7 @@
       "coverSmallWidth": 700,
       "external": "",
       "cta": "",
-      "github": "https://github.com/GooHvLiu/V3TM",
+      "github": "https://github.com/GuohvLiu/V3TM",
       "tech": [
         "Vue 3",
         "TypeScript",
@@ -803,7 +803,7 @@
     {
       "date": "2026-11-29",
       "title": "Beagle 自动化测试平台",
-      "github": "https://github.com/GooHvLiu/Beagle",
+      "github": "https://github.com/GuohvLiu/Beagle",
       "external": "",
       "tech": [
         "Node.js",
@@ -821,7 +821,7 @@
     {
       "date": "2026-11-29",
       "title": "Beehive 软件授权管理",
-      "github": "https://github.com/GooHvLiu/Beehive",
+      "github": "https://github.com/GuohvLiu/Beehive",
       "external": "",
       "tech": [
         "Node.js",
@@ -841,7 +841,7 @@
     {
       "date": "2026-11-29",
       "title": "Beagle 自动化测试平台",
-      "github": "https://github.com/GooHvLiu/Beagle",
+      "github": "https://github.com/GuohvLiu/Beagle",
       "external": "",
       "tech": [
         "Node.js",
@@ -859,7 +859,7 @@
     {
       "date": "2026-11-29",
       "title": "Beehive 软件授权管理",
-      "github": "https://github.com/GooHvLiu/Beehive",
+      "github": "https://github.com/GuohvLiu/Beehive",
       "external": "",
       "tech": [
         "Node.js",

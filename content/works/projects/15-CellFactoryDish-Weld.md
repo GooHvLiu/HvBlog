@@ -1,7 +1,7 @@
 ---
 date: '2025-8-5'
 title: '细胞工厂超声波焊接设备'
-github: 'https://github.com/GooHvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg'
+github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/CellFactoryDish/multi-layer.jpeg'
 external: ''
 tech:
   - 手动上料

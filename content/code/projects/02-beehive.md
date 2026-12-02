@@ -1,7 +1,7 @@
 ---
 date: '2026-11-29'
 title: 'Beehive 软件授权管理'
-github: 'https://github.com/GooHvLiu/Beehive'
+github: 'https://github.com/GuohvLiu/Beehive'
 tech:
   - Node.js
   - Express

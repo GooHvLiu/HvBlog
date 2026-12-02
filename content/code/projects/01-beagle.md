@@ -1,7 +1,7 @@
 ---
 date: '2026-11-29'
 title: 'Beagle 自动化测试平台'
-github: 'https://github.com/GooHvLiu/Beagle'
+github: 'https://github.com/GuohvLiu/Beagle'
 tech:
   - Node.js
   - Express

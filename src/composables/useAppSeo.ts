@@ -71,7 +71,7 @@ export function useAppSeo(options: SeoOptions): void {
       {
         '@type': 'Person',
         '@id': `${siteConfig.url}/#person`,
-        name: 'GooHv Liu',
+        name: 'Guohv Liu',
         url: siteConfig.url,
         sameAs: visibleSocialLinks.map((link) => link.url),
       },
@@ -88,7 +88,7 @@ export function useAppSeo(options: SeoOptions): void {
       { property: 'og:site_name', content: siteConfig.name },
       { property: 'og:url', content: absoluteUrl(siteConfig.url, sitePath(route.path)) },
       { property: 'og:locale', content: localeMeta[currentLocale.value].ogLocale },
-      { name: 'author', content: 'GooHv Liu' },
+      { name: 'author', content: 'Guohv Liu' },
       { property: 'og:image', content: absoluteUrl(siteConfig.url, sitePath('og-image.png')) },
       { property: 'og:image:width', content: '1200' },
       { property: 'og:image:height', content: '630' },
