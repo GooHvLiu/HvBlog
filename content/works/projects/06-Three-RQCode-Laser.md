@@ -1,7 +1,7 @@
 ---
 date: '2023-10-7'
 title: '冻存管三码合一镭雕组装机'
-github: 'https://github.com/GooHvLiu/HvBlog/blob/main/public/files/cryovial/three-RQCode-laser.jpeg'
+github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/cryovial/three-RQCode-laser.jpeg'
 external: ''
 tech:
   - 柔性振动盘

@@ -1,7 +1,7 @@
 ---
 date: '2025-9-25'
 title: '卡式瓶视检下料装盒机'
-github: 'https://github.com/GooHvLiu/HvBlog/blob/main/public/files/Cartridge/bottle.jpeg'
+github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/Cartridge/bottle.jpeg'
 external: ''
 tech:
   - 视觉追踪

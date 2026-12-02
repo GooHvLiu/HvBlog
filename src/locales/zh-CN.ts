@@ -17,11 +17,11 @@ const messages = {
     amber: '琥珀橙',
   },
   footer: {
-    credit: 'Powered by GooHv',
+    credit: 'Powered by Guohv',
     basedOn: 'Brittany',
   },
   seo: {
-    homeTitle: 'GooHv Liu',
+    homeTitle: 'Guohv Liu',
     notFoundTitle: '页面未找到',
   },
   notFound: {
@@ -31,7 +31,7 @@ const messages = {
   },
   hero: {
     greeting: '你好，我叫',
-    name: 'GooHv Liu',
+    name: 'Guohv Liu',
     tagline: '智能装备企业职业经理人...',
     descriptionBefore: '专注于智能装备设备研发与制造。目前，我在',
     employer: ' 医疗智能装备 ',
@@ -41,7 +41,7 @@ const messages = {
   about: {
     heading: '我的信息',
     photoAlt: '头像',
-    p1: '你好！我叫 GooHv，喜欢接触新鲜事物、探索前沿科技；思维敏捷，善于沟通。2010 年入行，专注智能装备，涉及 3C、光伏、医疗三大板块。',
+    p1: '你好！我叫 Guohv，喜欢接触新鲜事物、探索前沿科技；思维敏捷，善于沟通。2010 年入行，专注智能装备，涉及 3C、光伏、医疗三大板块。',
     p2: '2010 年 - 2021 年，我有幸在 {SIFO}、{CYG}，主导开发 Apple 产品相关的测试与组装装备，从助理机械工程师一路做到总工程师，再到研发总监，最多带领 112 位研发人员攻关。',
     p3: '2021 年 - 2022 年，在 {LONGi} 做了一年新技术路线的设备研发，后因公司整体搬迁西安而离开。',
     p4: '2022 年 - 至今，专注医疗胰岛素笔零部件组装、检测；管类耗材包装、贴标；卡式瓶 / 预充针 / 西林瓶的生产、检测、灌装、真空加塞、包装、热封；笔式注射器组装、检测等。',

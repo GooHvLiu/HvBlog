@@ -2,7 +2,7 @@
 title: 'HvBlog 静态博客'
 order: 1
 cover: './desc.png'
-github: 'https://github.com/GooHvLiu/HvBlog'
+github: 'https://github.com/GuohvLiu/HvBlog'
 tech:
   - Vue 3
   - Vite

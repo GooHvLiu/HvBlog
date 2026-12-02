@@ -2,7 +2,7 @@
 title: 'FVBT 前端极简框架基座'
 order: 3
 cover: './desc.png'
-github: 'https://github.com/GooHvLiu/FVBT'
+github: 'https://github.com/GuohvLiu/FVBT'
 tech:
   - Vue 3
   - TypeScript
